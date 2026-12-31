@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="12" height="9" tilewidth="16" tileheight="16" infinite="0" nextlayerid="3" nextobjectid="1">
+ <tileset firstgid="1" name="farm" tilewidth="16" tileheight="16" tilecount="132" columns="12">
+  <image source="farm.png" width="192" height="176"/>
+ </tileset>
+ <tileset firstgid="133" name="town" tilewidth="16" tileheight="16" tilecount="132" columns="12">
+  <image source="town.png" width="192" height="176"/>
+ </tileset>
+ <tileset firstgid="265" name="dungeon" tilewidth="16" tileheight="16" tilecount="132" columns="12">
+  <image source="dungeon.png" width="192" height="176"/>
+ </tileset>
+ <tileset firstgid="397" name="lake" tilewidth="16" tileheight="16" tilecount="198" columns="18">
+  <image source="lake.png" width="288" height="176"/>
+ </tileset>
+ <tileset firstgid="595" source="cemetery.png"/>
+ <tileset firstgid="655" source="farming.png"/>
+ <tileset firstgid="655" source="crops.png"/>
+ <layer id="1" name="Livello tile 1" width="12" height="9">
+  <data encoding="csv">
+133,145,146,147,133,133,133,133,397,397,433,434,
+176,157,158,159,133,133,133,133,397,397,451,490,
+133,169,170,171,133,133,133,133,397,398,397,451,
+133,176,133,398,398,145,147,133,133,133,133,133,
+133,145,147,133,398,169,171,133,133,133,133,133,
+133,169,171,397,398,398,133,397,397,397,398,133,
+397,176,397,397,397,397,14,52,52,52,133,133,
+398,398,176,397,397,397,26,52,52,52,133,133,
+397,397,176,398,133,397,38,52,52,52,398,133
+</data>
+ </layer>
+ <layer id="2" name="Livello tile 2" width="12" height="9">
+  <data encoding="csv">
+399,0,0,0,0,0,133,0,0,0,122,0,
+0,0,0,0,0,123,0,0,122,399,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,121,0,2147483770,0,
+0,0,0,399,0,0,0,0,0,2147483771,0,0,
+0,0,0,0,0,177,178,178,178,178,179,0,
+0,0,0,0,0,191,31,43,42,53,191,0,
+0,0,0,0,190,191,31,7,43,54,191,399,
+0,399,0,0,0,201,31,6,18,7,203,85
+</data>
+ </layer>
+</map>
